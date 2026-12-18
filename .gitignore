@@ -44,3 +44,4 @@ bunfig.toml
 /src/content/blog/test.*
 /test/
 .venv/
+/memo/
