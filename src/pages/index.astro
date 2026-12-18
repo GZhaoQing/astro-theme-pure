@@ -11,9 +11,9 @@ import SkillLayout from '@/components/home/SkillLayout.astro'
 import PostPreview from '@/components/pages/PostPreview.astro'
 import config from '@/site-config'
 
-const languages = ['Html', 'JavaScript', 'CSS', 'Shell']
+const languages = ['Html', 'CSS', 'ECMAScript', 'Shell']
 const frontend = ['TypeScript', 'Vite', 'Webpack', 'Astro']
-const backend = ['Cloudflare', 'Waline']
+const backend = ['Cloudflare']
 
 const MAX_POSTS = 10
 const allPosts = await getBlogCollection()
@@ -59,7 +59,7 @@ if (!images[imagePath])
       </div>
 
       {/* Get template */}
-      <a
+      <!-- <a
         href='https://github.com/cworld1/astro-theme-pure'
         target='_blank'
         class='flex flex-row items-center gap-x-3 rounded-full border bg-background px-4 py-2 text-sm shadow-sm transition-shadow hover:shadow-md'
@@ -73,7 +73,7 @@ if (!images[imagePath])
         <p class='font-medium text-muted-foreground'>
           <T k='home.getTemplate' />
         </p>
-      </a>
+      </a> -->
     </section>
 
     <div id='content' class='animate flex flex-col gap-y-10 md:w-4/5 lg:w-5/6'>

@@ -81,7 +81,7 @@ export const zh = {
     education: '教育',
     websiteList: '网站列表',
     certifications: '证书',
-    skills: '技能',
+    skills: '本站架构',
     languages: '语言',
     frontend: '前端',
     backend: '后端',

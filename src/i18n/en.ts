@@ -79,7 +79,7 @@ export const en = {
     education: 'Education',
     websiteList: 'Website List',
     certifications: 'Certifications',
-    skills: 'Skills',
+    skills: 'Site Architecture',
     languages: 'Languages',
     frontend: 'Frontend',
     backend: 'Backend',
